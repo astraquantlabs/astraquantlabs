@@ -137,13 +137,13 @@ Please read the individual repository's contribution guidance before submitting 
 
 ## 💬 Join the Community
 
-Connect with other developers, discuss programming, share projects, and learn together in **Python D.S**.
+Connect with other developers, discuss programming, share projects, and learn together in **Developers Home**.
 
 <div align="center">
 
-[![Join Python D.S on Discord](https://img.shields.io/badge/JOIN%20THE%20COMMUNITY-Python%20D.S-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/P8jVhGmsnb)
+[![Join Developers Home on Discord](https://img.shields.io/badge/JOIN%20THE%20COMMUNITY-Python%20D.S-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Dj6X6aJgTy)
 
-[**Join Python D.S →**](https://discord.gg/P8jVhGmsnb)
+[**Join Developers Home →**](https://discord.gg/Dj6X6aJgTy)
 
 </div>
 
