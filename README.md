@@ -2,50 +2,51 @@
 
 # AstraQuant Labs
 
-### Independent software engineering · Discord automation · Developer tools
+**Independent software development · Open source · Community tooling**
 
-Building practical open-source software with an emphasis on maintainability, privacy, security, and clear documentation.
+Building practical software with a focus on maintainability, privacy, security, and clear documentation.
 
-[![GitHub](https://img.shields.io/badge/GitHub-astraquantlabs-181717?style=for-the-badge&logo=github)](https://github.com/astraquantlabs)
-[![Explore projects](https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github)](https://github.com/astraquantlabs?tab=repositories)
+[Repositories](https://github.com/astraquantlabs?tab=repositories) · [Activity](https://github.com/astraquantlabs)
 
 </div>
 
 ---
 
-## What I work on
+## Focus
 
-My primary focus is **Discord automation and community software**: moderation workflows, modmail, developer utilities, and self-hosted tools.
+I build and maintain small-to-medium software projects, with current emphasis on Discord automation and developer-community tooling.
 
-I value secure defaults, least-privilege permissions, tests for authorization and moderation, maintainable architecture, honest documentation, and backward-compatible upgrades that respect user data.
+- Discord bots, moderation workflows, and modmail
+- Bun, TypeScript, discord.js, SQLite, and Python
+- Developer utilities and technical learning resources
+- Security-conscious defaults, tests, and operational documentation
 
 ## Featured projects
 
 ### [Programming Bot — Bun + TypeScript](https://github.com/astraquantlabs/Mail_Mod)
 
-An open-source, self-hosted Discord bot for programming communities, built with Bun, TypeScript, discord.js, and SQLite.
+A self-hosted Discord bot for programming communities, built with Bun, TypeScript, discord.js, and SQLite.
 
-- Moderation and configurable automoderation.
-- Modmail and staff workflows.
-- Programming lookup commands and community games.
-- Setup and security configuration through Discord; no web dashboard.
-- Apache-2.0 licensed.
+- Moderation and configurable automod
+- Anti-nuke monitoring and modmail workflows
+- Programming lookup commands and community games
+- Admin-only setup in Discord; no web dashboard
 
-**Status:** Actively developed. Review the repository's production limitations and privacy notes before deployment.
+**Status:** actively developed. Review the repository's limitations and staging guidance before production use.
 
-### [Programming Bot — Python (legacy)](https://github.com/astraquantlabs/Modmail-Python.bot)
+### [Programming Bot — Python](https://github.com/astraquantlabs/Modmail-Python.bot)
 
-The earlier Python implementation, organized around modular cogs and services. Kept public for existing users and historical continuity.
+The earlier Python implementation, organized around cogs and shared services. Kept public as a separate legacy codebase; it is not merged into the Bun version.
 
 ## More projects
 
-| Project | What it contains |
+| Project | Description |
 |---|---|
-| [Privacy-toolkit](https://github.com/astraquantlabs/Privacy-toolkit) | Learning resources about privacy, DNS, VPNs, and secure applications |
-| [Dev-toolkit](https://github.com/astraquantlabs/Dev-toolkit) | Developer utilities and technical resources |
-| [Codes-termux](https://github.com/astraquantlabs/Codes-termux) | Termux, Android, and Linux setup guides |
-| [Jarvis.ai-phone](https://github.com/astraquantlabs/Jarvis.ai-phone) | A small command-driven assistant written in C; experimental |
-| [tool-h](https://github.com/astraquantlabs/tool-h) | Experimental Flask utility; not recommended for public deployment until security review |
+| [Privacy-toolkit](https://github.com/astraquantlabs/Privacy-toolkit) | Introductory resources on VPNs, DNS, and privacy-focused apps |
+| [Dev-toolkit](https://github.com/astraquantlabs/Dev-toolkit) | Small developer scripts, network utilities, and setup notes |
+| [Codes-termux](https://github.com/astraquantlabs/Codes-termux) | Termux and Android/Linux learning notes |
+| [Jarvis.ai-phone](https://github.com/astraquantlabs/Jarvis.ai-phone) | A basic command-driven C assistant with speech output |
+| [tool-h](https://github.com/astraquantlabs/tool-h) | Experimental Flask utility; currently requires a security review before network deployment |
 
 ## Technologies
 
@@ -61,13 +62,17 @@ The earlier Python implementation, organized around modular cogs and services. K
 
 </div>
 
-## Collaboration
+## Engineering principles
 
-Focused bug reports, reproducible issues, documentation improvements, and carefully scoped pull requests are welcome. Read each project's contribution guide before opening a change.
+- **Security by default:** never commit credentials; minimize permissions and exposed services.
+- **Test critical behavior:** especially authorization, moderation, persistence, and error handling.
+- **Honest project status:** distinguish implemented, experimental, and planned functionality.
+- **Data preservation:** make schema changes deliberate and provide recovery guidance.
+- **Maintainability:** focused modules, useful documentation, and reviewable changes.
 
-- [Browse all repositories](https://github.com/astraquantlabs?tab=repositories)
-- [Review Programming Bot issues](https://github.com/astraquantlabs/Mail_Mod/issues)
-- [Read Programming Bot contribution guide](https://github.com/astraquantlabs/Mail_Mod/blob/main/CONTRIBUTING.md)
+## Contributing
+
+Constructive bug reports, focused feature proposals, and pull requests are welcome. Read each project's contribution and security policies before submitting. Never include tokens, private messages, user data, or database files in issues.
 
 ---
 
