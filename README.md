@@ -80,4 +80,6 @@ Focused bug reports, reproducible issues, documentation improvements, and carefu
 
 **BUILD · TEST · DOCUMENT · IMPROVE**
 
+[Open a focused issue](https://github.com/astraquantlabs/Mail_Mod/issues/new/choose) · [Browse open-source projects](https://github.com/astraquantlabs?tab=repositories)
+
 </div>
