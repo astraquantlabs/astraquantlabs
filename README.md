@@ -17,12 +17,7 @@ Building practical open-source software with an emphasis on maintainability, pri
 
 My primary focus is **Discord automation and community software**: moderation workflows, modmail, developer utilities, and self-hosted tools.
 
-I value:
-- Secure defaults, least-privilege permissions, and explicit trust boundaries.
-- Tests for important behavior, especially authorization and moderation.
-- Small, reviewable changes and maintainable architecture.
-- Honest documentation of limitations, data handling, and deployment requirements.
-- Backward-compatible upgrades that respect existing user data.
+I value secure defaults, least-privilege permissions, tests for authorization and moderation, maintainable architecture, honest documentation, and backward-compatible upgrades that respect user data.
 
 ## Featured projects
 
@@ -79,7 +74,5 @@ Focused bug reports, reproducible issues, documentation improvements, and carefu
 <div align="center">
 
 **BUILD · TEST · DOCUMENT · IMPROVE**
-
-[Open a focused issue](https://github.com/astraquantlabs/Mail_Mod/issues/new/choose) · [Browse open-source projects](https://github.com/astraquantlabs?tab=repositories)
 
 </div>
